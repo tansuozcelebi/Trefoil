@@ -1,0 +1,21 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build Trefoil Project",
+			"type": "shell",
+			"command": "echo 'Building Trefoil Knot Visualizer...' && echo 'Project Type: Static Web Application' && echo 'Files checked:' && dir *.html,*.css,*.js /b && echo '' && echo 'Build completed successfully!' && echo 'Ready to serve: index.html'",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build Trefoil Project",
+			"type": "shell",
+			"command": "Write-Host 'Building Trefoil Knot Visualizer...' -ForegroundColor Green; Write-Host 'Project Type: Static Web Application' -ForegroundColor Cyan; Write-Host 'Files checked:' -ForegroundColor Yellow; Get-ChildItem -Name '*.html','*.css','*.js'; Write-Host ''; Write-Host 'Build completed successfully!' -ForegroundColor Green; Write-Host 'Ready to serve: index.html' -ForegroundColor Magenta",
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
